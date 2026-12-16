@@ -21,18 +21,20 @@ import org.openqa.selenium.support.ui.WebDriverWait
 public class TrueTestScripts {
     public static void login(Map parameters = [:]) {
         try {
-            // Trigger a Login test case
-    // import com.kms.katalon.core.model.FailureHandling
-    // import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
-    // import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
-    // WebUI.callTestCase(findTestCase('<path to testcase>/Login'), [:], FailureHandling.CONTINUE_ON_FAILURE)
-    // Trigger a custom Login method
-    // import your.package
-    // import authentication.Login
-    // call your custom login method
-    // Login.login()
-    // Trigger a custom Login keyword
-    // CustomKeywords.login()
+            def byCss = { String s ->
+        new com.kms.katalon.core.testobject.TestObject(s).addProperty('css',
+            com.kms.katalon.core.testobject.ConditionType.EQUALS, s)
+    }
+    def byXpath = { String s ->
+        new com.kms.katalon.core.testobject.TestObject(s).addProperty('xpath',
+            com.kms.katalon.core.testobject.ConditionType.EQUALS, s)
+    }
+    def WebUI = com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords
+    WebUI.navigateToUrl(internal.GlobalVariable.application_domain + '/login')
+    WebUI.setText(byCss('#email'), 'demo@example.com')
+    WebUI.setText(byCss('#password'), 'demo123')
+    WebUI.click(byXpath("//form//button[normalize-space()='Login']"))
+    WebUI.waitForElementNotPresent(byCss('#password'), 10)
         } catch(Exception e) {
             if (e.getCause() instanceof WebElementNotFoundException) {
                 KeywordUtil.logInfo(e.getMessage())

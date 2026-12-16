@@ -8,7 +8,7 @@
       <properties>
          <entry>
             <key>integratedValue</key>
-            <value>{&quot;author&quot;:null,&quot;status&quot;:&quot;DRAFT&quot;,&quot;assignee&quot;:&quot;&quot;,&quot;linkedTestCaseIds&quot;:[],&quot;customFields&quot;:{&quot;customField&quot;:[{&quot;key&quot;:&quot;featureArea&quot;,&quot;value&quot;:[]},{&quot;key&quot;:&quot;testType&quot;,&quot;value&quot;:[]}]},&quot;priority&quot;:&quot;MEDIUM&quot;,&quot;automationStatus&quot;:null,&quot;preCondition&quot;:null}</value>
+            <value>{&quot;status&quot;: &quot;DRAFT&quot;, &quot;source&quot;: &quot;User Session&quot;}</value>
          </entry>
       </properties>
       <type>TESTCASE</type>
@@ -131,14 +131,14 @@
       <name>input_zip</name>
    </variable>
    <variable>
-      <defaultValue>'[{"index":1,"label":"India","value":"India"}]'</defaultValue>
+      <defaultValue>'[{&quot;index&quot;:1,&quot;label&quot;:&quot;India&quot;,&quot;value&quot;:&quot;India&quot;}]'</defaultValue>
       <description>Step 16: Select option with input value from select country - (Input data variable)</description>
       <id>a9bc5561-2635-4a6c-a99b-80f1587b0ba5</id>
       <masked>false</masked>
       <name>select_country</name>
    </variable>
    <variable>
-      <defaultValue>'[{"index":1,"label":"Punjab","value":"Punjab"}]'</defaultValue>
+      <defaultValue>'[{&quot;index&quot;:1,&quot;label&quot;:&quot;Punjab&quot;,&quot;value&quot;:&quot;Punjab&quot;}]'</defaultValue>
       <description>Step 17: Select option with input value from select state - (Input data variable)</description>
       <id>6114639c-1af3-43d4-a443-5a687c863b78</id>
       <masked>false</masked>
