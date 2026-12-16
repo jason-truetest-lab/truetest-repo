@@ -131,3 +131,4 @@ WebUI.takeFullPageScreenshotAsCheckpoint('TC1-Add a product to the cart and ente
 def teardown() {
 	WebUI.closeBrowser()
 }
+// MARKER: sua tay truoc khi regenerate
