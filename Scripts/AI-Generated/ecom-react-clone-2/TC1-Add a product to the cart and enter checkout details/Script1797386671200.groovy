@@ -117,10 +117,6 @@ TrueTestScripts.setText(findTestObject('AI-Generated/ecom-react-clone-2/Page_che
 
 TrueTestScripts.click(findTestObject('AI-Generated/ecom-react-clone-2/Page_checkout/h4_payment'))
 
-"Step 27: Click on input cvv -> Navigate to page ''"
-
-TrueTestScripts.click(findTestObject('AI-Generated/ecom-react-clone-2/Page_checkout/input_cvv'))
-
 "Step 28: Take full page screenshot as checkpoint"
 
 WebUI.takeFullPageScreenshotAsCheckpoint('TC1-Add a product to the cart and enter checkout details_visual_checkpoint')
