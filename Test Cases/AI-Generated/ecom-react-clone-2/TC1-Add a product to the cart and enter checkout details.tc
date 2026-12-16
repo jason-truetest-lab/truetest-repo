@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Add a product to the cart, open checkout, and enter shipping and payment details without a recorded submission.</description>
+   <name>TC1-Add a product to the cart and enter checkout details</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>integratedValue</key>
+            <value>{&quot;status&quot;: &quot;DRAFT&quot;, &quot;source&quot;: &quot;User Session&quot;}</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <integratedEntity>
+      <productName>TRUETEST</productName>
+      <properties>
+         <entry>
+            <key>flowId</key>
+            <value>fabfe52a-672c-4afb-8655-23e0af5f1fca</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <origin>TRUETEST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7ccb5540-2049-4841-98fb-48c98d435607</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1781f1ab-98a6-4b3c-aa43-16f6c8db4987</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6e56411a-4617-4685-8011-cef666afa9a4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9c38c320-2ec8-4fad-96eb-75c008ef54da</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>12b45445-e31b-4943-8fbd-aee8ba0c3e7e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>94869543-c293-4044-8b08-d1bc2c0ce191</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>40c090f3-31e9-4479-abbe-f531758c9666</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5707a08f-862a-4895-b136-ce2106f2cc5f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a9bc5561-2635-4a6c-a99b-80f1587b0ba5</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6114639c-1af3-43d4-a443-5a687c863b78</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'123 Test St'</defaultValue>
+      <description>Step 15: Enter input value in input address - (Input data variable)</description>
+      <id>1781f1ab-98a6-4b3c-aa43-16f6c8db4987</id>
+      <masked>false</masked>
+      <name>input_address</name>
+   </variable>
+   <variable>
+      <defaultValue>'4111111111111111'</defaultValue>
+      <description>Step 23: Enter input value in input creditCardNumber - (Input data variable)</description>
+      <id>6e56411a-4617-4685-8011-cef666afa9a4</id>
+      <masked>false</masked>
+      <name>input_creditCardNumber</name>
+   </variable>
+   <variable>
+      <defaultValue>'12/30'</defaultValue>
+      <description>Step 25: Enter input value in input expiration - (Input data variable)</description>
+      <id>9c38c320-2ec8-4fad-96eb-75c008ef54da</id>
+      <masked>false</masked>
+      <name>input_expiration</name>
+   </variable>
+   <variable>
+      <defaultValue>'Jason'</defaultValue>
+      <description>Step 10: Enter input value in input firstName - (Input data variable)</description>
+      <id>12b45445-e31b-4943-8fbd-aee8ba0c3e7e</id>
+      <masked>false</masked>
+      <name>input_firstName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Tester'</defaultValue>
+      <description>Step 12: Enter input value in input lastName - (Input data variable)</description>
+      <id>94869543-c293-4044-8b08-d1bc2c0ce191</id>
+      <masked>false</masked>
+      <name>input_lastName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Jason Tester'</defaultValue>
+      <description>Step 21: Enter input value in input nameOnCard - (Input data variable)</description>
+      <id>40c090f3-31e9-4479-abbe-f531758c9666</id>
+      <masked>false</masked>
+      <name>input_nameOnCard</name>
+   </variable>
+   <variable>
+      <defaultValue>'140001'</defaultValue>
+      <description>Step 19: Enter input value in input zip - (Input data variable)</description>
+      <id>5707a08f-862a-4895-b136-ce2106f2cc5f</id>
+      <masked>false</masked>
+      <name>input_zip</name>
+   </variable>
+   <variable>
+      <defaultValue>'[{&quot;index&quot;:1,&quot;label&quot;:&quot;India&quot;,&quot;value&quot;:&quot;India&quot;}]'</defaultValue>
+      <description>Step 16: Select option with input value from select country - (Input data variable)</description>
+      <id>a9bc5561-2635-4a6c-a99b-80f1587b0ba5</id>
+      <masked>false</masked>
+      <name>select_country</name>
+   </variable>
+   <variable>
+      <defaultValue>'[{&quot;index&quot;:1,&quot;label&quot;:&quot;Punjab&quot;,&quot;value&quot;:&quot;Punjab&quot;}]'</defaultValue>
+      <description>Step 17: Select option with input value from select state - (Input data variable)</description>
+      <id>6114639c-1af3-43d4-a443-5a687c863b78</id>
+      <masked>false</masked>
+      <name>select_state</name>
+   </variable>
+</TestCaseEntity>
