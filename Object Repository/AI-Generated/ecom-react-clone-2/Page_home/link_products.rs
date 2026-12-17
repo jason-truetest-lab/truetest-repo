@@ -7,27 +7,27 @@
    <imagePath></imagePath>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>li:nth-of-type(2) > .nav-link</value>
-      </entry>
-      <entry>
-         <key>BASIC</key>
-         <value>//*[@class = 'nav-link' and @href = '/product' and (text() = 'Products' or . = 'Products')]</value>
+         <key>XPATH</key>
+         <value>//body/div[1]/nav[1]/div[1]/div[1]/ul[1]/li[2]/a[1]</value>
       </entry>
       <entry>
          <key>IMAGE</key>
          <value></value>
       </entry>
       <entry>
-         <key>XPATH</key>
-         <value>//body/div[1]/nav[1]/div[1]/div[1]/ul[1]/li[2]/a[1]</value>
+         <key>CSS</key>
+         <value>li:nth-of-type(2) &gt; .nav-link</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@class = 'nav-link' and @href = '/product' and (text() = 'Products' or . = 'Products')]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>CSS</selectorMethod>
    <smartLocatorCollection>
       <entry>
          <key>SMART_LOCATOR</key>
-         <value>internal:role=link[name=&quot;Products&quot;s]</value>
+         <value>internal:role=link[name="Products"s]</value>
       </entry>
    </smartLocatorCollection>
    <smartLocatorEnabled>true</smartLocatorEnabled>
