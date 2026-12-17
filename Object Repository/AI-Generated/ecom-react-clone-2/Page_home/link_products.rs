@@ -7,27 +7,27 @@
    <imagePath></imagePath>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//body/div[1]/nav[1]/div[1]/div[1]/ul[1]/li[2]/a[1]</value>
+         <key>CSS</key>
+         <value>li:nth-of-type(2) > .nav-link</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@class = 'nav-link' and @href = '/product' and (text() = 'Products' or . = 'Products')]</value>
       </entry>
       <entry>
          <key>IMAGE</key>
          <value></value>
       </entry>
       <entry>
-         <key>CSS</key>
-         <value>li:nth-of-type(2) &gt; .nav-link</value>
-      </entry>
-      <entry>
-         <key>BASIC</key>
-         <value>//*[@class = 'nav-link' and @href = '/product' and (text() = 'Products' or . = 'Products')]</value>
+         <key>XPATH</key>
+         <value>//body/div[1]/nav[1]/div[1]/div[1]/ul[1]/li[2]/a[1]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>CSS</selectorMethod>
    <smartLocatorCollection>
       <entry>
          <key>SMART_LOCATOR</key>
-         <value>internal:role=link[name="Products"s]</value>
+         <value>internal:role=link[name=&quot;Products&quot;s]</value>
       </entry>
    </smartLocatorCollection>
    <smartLocatorEnabled>true</smartLocatorEnabled>
@@ -38,7 +38,7 @@
       <name>class</name>
       <type>Main</type>
       <value>nav-link</value>
-      <webElementGuid>8fa27a97-a2ff-4f91-bf3a-11b258cbc8be</webElementGuid>
+      <webElementGuid>b41d697d-45f7-499f-bf3c-ea41901515e8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -46,7 +46,7 @@
       <name>href</name>
       <type>Main</type>
       <value>/product</value>
-      <webElementGuid>ee9c1d35-116e-4492-b0fc-a86d7baf39c0</webElementGuid>
+      <webElementGuid>3a964f69-2a56-4ee5-afeb-66f6e83f3dbe</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -54,6 +54,6 @@
       <name>text</name>
       <type>Main</type>
       <value>Products</value>
-      <webElementGuid>b9e1263b-9289-415a-a4d2-da0bfc6234aa</webElementGuid>
+      <webElementGuid>72d4cd53-1466-42ce-adcc-bf467fe6bc6e</webElementGuid>
    </webElementProperties>
 </WebElementEntity>
