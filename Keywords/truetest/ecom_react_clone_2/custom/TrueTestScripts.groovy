@@ -21,20 +21,7 @@ import org.openqa.selenium.support.ui.WebDriverWait
 public class TrueTestScripts {
     public static void login(Map parameters = [:]) {
         try {
-            def byCss = { String s ->
-        new com.kms.katalon.core.testobject.TestObject(s).addProperty('css',
-            com.kms.katalon.core.testobject.ConditionType.EQUALS, s)
-    }
-    def byXpath = { String s ->
-        new com.kms.katalon.core.testobject.TestObject(s).addProperty('xpath',
-            com.kms.katalon.core.testobject.ConditionType.EQUALS, s)
-    }
-    def WebUI = com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords
-    WebUI.navigateToUrl(internal.GlobalVariable.application_domain + '/login')
-    WebUI.setText(byCss('#email'), 'demo@example.com')
-    WebUI.setText(byCss('#password'), 'demo123')
-    WebUI.click(byXpath("//form//button[normalize-space()='Login']"))
-    WebUI.waitForElementNotPresent(byCss('#password'), 10)
+            
         } catch(Exception e) {
             if (e.getCause() instanceof WebElementNotFoundException) {
                 KeywordUtil.logInfo(e.getMessage())
