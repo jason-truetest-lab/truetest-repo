@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description>Open the playground, explore text and traffic comparison options, and continue to the forms practice page.</description>
-   <name>WFAFRMFA-TEST</name>
+   <name>TC1-Explore playground text and traffic comparison tools</name>
    <tag></tag>
    <integratedEntity>
       <productName>TESTOPS</productName>
