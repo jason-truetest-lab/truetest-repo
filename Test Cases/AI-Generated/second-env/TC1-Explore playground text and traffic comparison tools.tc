@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Open the playground, explore text and traffic comparison options, and continue to the forms practice page.</description>
+   <name>TC1-Explore playground text and traffic comparison tools</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>integratedValue</key>
+            <value>{&quot;status&quot;: &quot;DRAFT&quot;, &quot;source&quot;: &quot;User Session&quot;}</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <integratedEntity>
+      <productName>TRUETEST</productName>
+      <properties>
+         <entry>
+            <key>flowId</key>
+            <value>0489ebf9-32fa-4382-b2e6-85779db6fccc</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <origin>TRUETEST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0923a164-32c9-4da6-8c93-bab4c12c3ff8</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e344be14-039c-4e9d-9f73-b046901f53ae</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0ca003fa-348b-4a8b-b7ff-88e31b4310ba</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>de6ae942-4abc-4adb-9a51-cd81b250f8ed</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9ff45d40-2d3a-4c00-948c-42df0f773059</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'1. Write test cases'</defaultValue>
+      <description>Step 3: Click on h2 testAutomation (writeTestCases) - (Dynamic locator variable)</description>
+      <id>e344be14-039c-4e9d-9f73-b046901f53ae</id>
+      <masked>false</masked>
+      <name>h2_testAutomation_InternalRoleHeadingName</name>
+   </variable>
+   <variable>
+      <defaultValue>'2. Automate in Katalon Studio'</defaultValue>
+      <description>Step 4: Click on h2 testAutomation (automateInKatalonStudio) - (Dynamic locator variable)</description>
+      <id>0ca003fa-348b-4a8b-b7ff-88e31b4310ba</id>
+      <masked>false</masked>
+      <name>h2_testAutomation_InternalRoleHeadingName_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'div:nth-of-type(1) > .border > [class=&quot;h6\\ fw-bold&quot;]'</defaultValue>
+      <description>Step 3: Click on h2 testAutomation (writeTestCases) - (Dynamic locator variable)</description>
+      <id>de6ae942-4abc-4adb-9a51-cd81b250f8ed</id>
+      <masked>false</masked>
+      <name>h2_testAutomation_css_value</name>
+   </variable>
+   <variable>
+      <defaultValue>'div:nth-of-type(2) > .border > [class=&quot;h6\\ fw-bold&quot;]'</defaultValue>
+      <description>Step 4: Click on h2 testAutomation (automateInKatalonStudio) - (Dynamic locator variable)</description>
+      <id>9ff45d40-2d3a-4c00-948c-42df0f773059</id>
+      <masked>false</masked>
+      <name>h2_testAutomation_css_value_1</name>
+   </variable>
+</TestCaseEntity>
